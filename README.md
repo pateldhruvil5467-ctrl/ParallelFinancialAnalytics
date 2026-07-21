@@ -201,7 +201,7 @@ Before building the project, ensure the following are installed:
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/pateldhruvil5467-ctrl/ParallelFinancialAnalytics.git
 cd ParallelFinancialAnalytics
 ```
 
